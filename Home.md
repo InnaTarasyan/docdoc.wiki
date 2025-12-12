@@ -376,5 +376,23 @@ All code, content, and data handling are personally managed.
 
 # **Hashtags**
 
-`#PrimeDoctors #Laravel #Livewire #TailwindCSS #AlpineJS #Vite #NPIRegistry #HealthcareData #DoctorDirectory #ClinicSearch #Specialties #ArtisanCommands #PHP #MobileFirst #Accessibility #APIDriven`
+`#PrimeDoctors #Laravel #Livewire #TailwindCSS #AlpineJS #Vite #NPIRegistry #HealthcareData #DoctorDirectory #ClinicSearch #Specialties #ArtisanCommands 
+
+<img width="1841" height="931" alt="Screenshot" src="https://github.com/user-attachments/assets/1ba9781b-a658-4afe-b405-3df034761a6e" />
+#PHP #MobileFirst #Accessibility #APIDriven`
+
+
+<img width="1847" height="940" alt="Screenshot2" src="https://github.com/user-attachments/assets/d75992db-0d90-478b-aaa4-4bc18491be98" />
+
+<img width="1846" height="940" alt="Screenshot3" src="https://github.com/user-attachments/assets/0a3a6c3b-b220-421c-bddb-628099ee562b" />
+
+<img width="1839" height="939" alt="Screenshot4" src="https://github.com/user-attachments/assets/4ebffa63-177d-450f-bcfd-22232cf7e3e0" />
+
+<img width="1839" height="940" alt="Screenshot5" src="https://github.com/user-attachments/assets/0dd9c754-7ed0-4f2f-832f-e7a8d0817d50" />
+
+
+<img width="1841" height="935" alt="Screenshot6" src="https://github.com/user-attachments/assets/9cef8788-57a8-44e0-a742-72f25ebb6101" />
+
+
+
 
