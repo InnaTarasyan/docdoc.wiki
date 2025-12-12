@@ -1,10 +1,3 @@
-Below is a clean, structured **GitHub Wiki** version you can paste directly into your repository’s wiki.
-I kept the tone professional and documentation-oriented, without personal/sensitive details beyond what you already provided.
-
-If you want, I can also generate **separate pages** for each section (Home, Import Commands, API, etc.).
-
----
-
 # **PrimeDoctors — Healthcare Directory & NPI Ingestion Platform**
 
 PrimeDoctors is a **Laravel 12 + Livewire 3** application that ingests the official **NPI Registry (CMS/HHS)** data set and transforms it into a fast, mobile-first directory of doctors, organizations, and specialties. The platform includes production-ready import commands, a complete public interface, responsive UI components, and transparent legal/about pages.
@@ -384,8 +377,4 @@ All code, content, and data handling are personally managed.
 # **Hashtags**
 
 `#PrimeDoctors #Laravel #Livewire #TailwindCSS #AlpineJS #Vite #NPIRegistry #HealthcareData #DoctorDirectory #ClinicSearch #Specialties #ArtisanCommands #PHP #MobileFirst #Accessibility #APIDriven`
-
----
-
-If you'd like, I can also create **multi-page wiki navigation**, **SEO-friendly documentation**, or a **README.md** version.
 
